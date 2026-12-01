@@ -1,6 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
-
 # Keep Unity YAML and source files consistent across operating systems.
 *.cs text eol=lf
 *.shader text eol=lf
@@ -15,7 +14,6 @@
 *.prefab text eol=lf
 # Some .asset files use binary serialization; preserve Git's detection.
 *.asset text=auto
-
 # Binary artwork and audio must not undergo line-ending conversion.
 *.png binary
 *.jpg binary
@@ -27,3 +25,4 @@
 *.ogg binary
 *.ttf binary
 *.otf binary
+Assets/Scenes/Level0Exploration.unity filter=lfs diff=lfs merge=lfs -text

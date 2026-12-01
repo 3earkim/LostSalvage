@@ -1,0 +1,166 @@
+.level-zero {
+    position: absolute; left: 0; right: 0; top: 0; bottom: 0;
+    color: rgb(232, 230, 216); font-size: 16px;
+}
+Label { padding: 0; margin: 0; -unity-font-style: normal; }
+.menu { position: absolute; left: 0; right: 0; top: 0; bottom: 0; }
+.menu-fade { position: absolute; left: 0; right: 0; top: 0; bottom: 0; }
+.brand { position: absolute; left: 80px; top: 52px; }
+.brand-name { font-size: 12px; color: rgb(182, 182, 163); }
+.menu-body { position: absolute; left: 80px; top: 21%; width: 520px; }
+.eyebrow { font-size: 11px; letter-spacing: 2px; color: rgb(175, 170, 143); margin-bottom: 10px; }
+.display-title { font-size: 112px; letter-spacing: 8px; height: 140px; color: rgb(239, 237, 223); }
+.subtitle { font-size: 23px; letter-spacing: 2px; margin-top: 3px; }
+.description { font-size: 14px; color: rgb(155, 155, 137); margin-top: 17px; margin-bottom: 38px; }
+.primary-action {
+    flex-direction: row; align-items: center; justify-content: space-between;
+    width: 290px; height: 58px; padding-left: 22px; padding-right: 22px; margin: 0;
+    background-color: rgb(225, 224, 207); background-image: none;
+    color: rgb(33, 36, 27); border-width: 0; border-radius: 0;
+    transition-property: background-color, translate; transition-duration: 0.16s;
+}
+.primary-action:hover { background-color: rgb(246, 244, 226); translate: 3px 0; }
+.primary-action:focus { border-width: 1px; border-color: rgb(255, 255, 242); }
+.primary-action:active { background-color: rgb(185, 188, 166); }
+.primary-label { font-size: 16px; color: rgb(33, 36, 27); }
+.primary-arrow { font-size: 24px; color: rgb(33, 36, 27); }
+.menu-links { flex-direction: row; margin-top: 21px; }
+.text-action {
+    background-image: none; background-color: rgba(0, 0, 0, 0);
+    border-width: 0; border-radius: 0; padding: 0; margin: 0; margin-right: 30px;
+    color: rgb(160, 162, 142); font-size: 13px; height: 28px;
+    -unity-text-align: middle-left;
+}
+.text-action:hover, .text-action.selected, .text-action:focus { color: rgb(244, 241, 220); }
+.drawer { margin-top: 23px; padding-top: 17px; border-top-width: 1px; border-top-color: rgba(210, 211, 186, .18); width: 350px; }
+.control-row { flex-direction: row; height: 27px; }
+.control-key { width: 110px; font-size: 12px; color: rgb(226, 226, 202); }
+.control-value { font-size: 13px; color: rgb(164, 168, 146); }
+.menu-footer { position: absolute; left: 80px; right: 80px; bottom: 38px; flex-direction: row; justify-content: space-between; }
+.footer-copy { font-size: 11px; color: rgb(133, 139, 119); letter-spacing: 1px; }
+.footer-note { font-size: 12px; color: rgb(170, 173, 151); }
+.hud { position: absolute; left: 0; right: 0; top: 0; bottom: 0; }
+.location-mark { position: absolute; left: 38px; bottom: 32px; flex-direction: row; align-items: center; opacity: .75; }
+.location-number { font-size: 28px; color: rgb(226, 225, 203); padding-right: 13px; border-right-width: 1px; border-right-color: rgba(229, 229, 203, .35); }
+.location-copy { margin-left: 13px; }
+.location-title { font-size: 10px; letter-spacing: 2px; }
+.location-subtitle { font-size: 9px; letter-spacing: 1px; margin-top: 4px; color: rgb(166, 173, 145); }
+.crosshair { position: absolute; left: 50%; top: 50%; width: 3px; height: 3px; margin-left: -1.5px; margin-top: -1.5px; background-color: rgba(236, 237, 214, .6); border-radius: 2px; }
+.torch-status { position: absolute; right: 38px; bottom: 35px; flex-direction: row; align-items: center; opacity: .7; }
+.torch-icon { width: 24px; height: 22px; margin-right: 9px; }
+.torch-head { position: absolute; top: 3px; left: 3px; width: 14px; height: 5px; border-width: 1px; border-color: rgb(222, 224, 199); }
+.torch-body { position: absolute; top: 7px; left: 6px; width: 8px; height: 13px; border-width: 1px; border-color: rgb(222, 224, 199); }
+.torch-off { opacity: .35; }
+.torch-copy { font-size: 11px; margin-right: 12px; color: rgb(209, 215, 187); }
+.keycap { font-size: 10px; width: 22px; height: 22px; -unity-text-align: middle-center; border-width: 1px; border-color: rgba(221, 227, 201, .3); border-radius: 3px; }
+.first-hint { position: absolute; bottom: 40px; left: 28%; right: 28%; font-size: 11px; color: rgba(223, 224, 198, .65); -unity-text-align: middle-center; }
+.compact .brand { left: 48px; top: 32px; }
+.compact .menu-body { left: 48px; top: 15%; }
+.compact .display-title { font-size: 88px; height: 110px; }
+.compact .description { margin-bottom: 24px; }
+.compact .menu-footer { left: 48px; right: 48px; bottom: 24px; }
+.compact .drawer { margin-top: 14px; padding-top: 10px; }
+.short .menu-body { top: 12%; }
+.short .display-title { font-size: 80px; height: 104px; }
+.short .description { margin-top: 12px; margin-bottom: 24px; }
+.short .menu-links { margin-top: 16px; }
+.short .drawer { margin-top: 14px; padding-top: 10px; }
+.short .menu-footer { bottom: 24px; }
+.short .control-row { height: 23px; }
+.door-prompt { position: absolute; left: 25%; right: 25%; bottom: 20%; font-size: 17px; color: rgb(237, 237, 218); -unity-text-align: middle-center; -unity-text-outline-width: 1px; -unity-text-outline-color: rgba(0, 0, 0, .8); }
+.clear-screen { position: absolute; left: 0; right: 0; top: 0; bottom: 0; background-color: rgb(15, 19, 17); align-items: center; justify-content: center; }
+.clear-title { font-size: 60px; color: rgb(233, 238, 217); letter-spacing: 5px; }
+.clear-copy { font-size: 17px; color: rgb(188, 201, 178); margin-top: 18px; }
+.clear-day { font-size: 14px; color: rgb(142, 161, 135); margin-top: 14px; }
+.clear-restart { width: 180px; height: 48px; margin-top: 42px; background-color: rgb(43, 58, 46); color: rgb(231, 237, 216); border-width: 1px; border-color: rgb(86, 108, 83); border-radius: 3px; font-size: 16px; }
+.transition-screen { position: absolute; left: 0; right: 0; top: 0; bottom: 0; background-color: rgb(0, 0, 0); justify-content: center; align-items: center; }
+.transition-label { font-size: 13px; color: rgb(169, 175, 151); letter-spacing: 2px; }
+.day-label {
+    position: absolute;
+    left: 38px;
+    top: 27px;
+    font-size: 22px;
+    color: rgb(242, 242, 232);
+}
+.inventory-label {
+    position: absolute;
+    left: 38px;
+    top: 104px;
+    font-size: 12px;
+    color: rgba(242, 242, 232, 0.75);
+}
+.stamina-track, .battery-track {
+    position: absolute;
+    left: 38px;
+    top: 64px;
+    width: 300px;
+    height: 8px;
+    background-color: rgba(255, 255, 255, 0.16);
+}
+.stamina-fill, .battery-fill {
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.95);
+}
+.battery-track {
+    top: 82px;
+    background-color: rgba(245, 201, 64, 0.16);
+}
+.battery-fill {
+    background-color: rgb(245, 201, 64);
+}
+.charging-glow {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    background-size: 100% 100%;
+}
+.main-menu { position: absolute; left: -10px; right: -10px; top: -10px; bottom: -10px; background-color: rgb(24, 23, 14); }
+.main-body { position: absolute; left: 8%; top: 22%; width: 540px; }
+.main-eyebrow { font-size: 11px; letter-spacing: 3px; color: rgb(199, 182, 112); margin-bottom: 22px; }
+.main-title { font-size: 88px; height: 215px; letter-spacing: 6px; color: rgb(242, 236, 210); white-space: pre; }
+.main-start { flex-direction: row; justify-content: space-between; align-items: center; width: 280px; height: 56px; padding-left: 21px; padding-right: 21px; background-image: none; background-color: rgba(194, 175, 97, .12); color: rgb(235, 224, 174); border-width: 1px; border-color: rgba(218, 195, 112, .55); border-radius: 0; margin: 0; margin-top: 24px; transition-property: background-color; transition-duration: .16s; }
+.main-start-label { font-size: 16px; color: rgb(238, 228, 187); }
+.main-start-arrow { font-size: 22px; color: rgb(201, 180, 106); }
+.main-start:hover, .main-start:focus { background-color: rgba(211, 190, 106, .25); }
+.main-difficulty { width: 280px; margin-top: 44px; }
+.difficulty-heading { font-size: 12px; color: rgb(180, 169, 123); margin-bottom: 10px; }
+.difficulty-options { flex-direction: row; justify-content: space-between; }
+.difficulty-option { width: 134px; height: 42px; margin: 0; border-radius: 0; border-width: 1px; border-color: rgba(193, 177, 115, .3); background-image: none; background-color: rgba(30, 28, 18, .55); color: rgb(177, 169, 135); font-size: 14px; white-space: pre; -unity-text-align: middle-center; }
+.difficulty-option:hover { background-color: rgba(194, 175, 97, .16); border-color: rgba(218, 195, 112, .7); }
+.difficulty-option.selected { background-color: rgba(194, 175, 97, .24); border-color: rgb(218, 195, 112); color: rgb(248, 237, 192); }
+.difficulty-option:focus { border-color: rgb(248, 237, 192); }
+.main-menu .text-action { color: rgb(184, 177, 141); }
+.main-menu .text-action:hover, .main-menu .text-action:focus { color: rgb(255, 244, 195); }
+.main-art { position: absolute; left: 0; right: 0; top: 0; bottom: 0; background-size: cover; background-position: center center; }
+.main-photo-shade { position: absolute; left: 0; right: 0; top: 0; bottom: 0; background-size: 100% 100%; }
+.main-footer { position: absolute; left: 8%; bottom: 38px; font-size: 10px; letter-spacing: 2px; color: rgb(143, 139, 109); }
+.compact .main-body { left: 48px; top: 12%; width: 500px; }
+.compact .main-title { font-size: 76px; height: 190px; }
+.short .main-body { top: 9%; }
+.short .main-title { font-size: 76px; height: 185px; }
+.short .main-eyebrow { margin-bottom: 12px; }
+.short .main-description { margin-bottom: 22px; }
+.damage-overlay, .damage-layer { position: absolute; left: 0; right: 0; top: 0; bottom: 0; background-size: 100% 100%; }
+.game-over-screen { position: absolute; left: 0; right: 0; top: 0; bottom: 0; background-color: rgb(0, 0, 0); justify-content: center; align-items: center; }
+.game-over-title { font-size: 64px; letter-spacing: 6px; color: rgb(223, 207, 197); }
+.game-over-reason { margin-top: 20px; font-size: 20px; color: rgb(188, 175, 166); }
+.guide-screen { position: absolute; left: 0; right: 0; top: 0; bottom: 0; background-color: rgba(4, 7, 5, .82); justify-content: center; align-items: center; }
+.guide-book { width: 1120px; max-width: 92%; height: 710px; max-height: 86%; background-color: rgb(46, 57, 43); border-width: 8px; border-color: rgb(46, 57, 43); border-radius: 7px; }
+.guide-pages { flex-direction: row; flex-grow: 1; min-height: 0; background-color: rgb(219, 209, 173); }
+.guide-page { width: 49%; flex-grow: 1; padding: 30px 32px 14px 32px; background-color: rgb(232, 222, 189); }
+.guide-spine { width: 18px; flex-shrink: 0; background-color: rgb(190, 177, 140); border-left-width: 2px; border-right-width: 2px; border-color: rgb(205, 191, 153); }
+.guide-scroll { flex-grow: 1; min-height: 0; }
+.guide-eyebrow { font-size: 10px; letter-spacing: 2px; color: rgb(118, 111, 82); margin-bottom: 12px; }
+.guide-title { font-size: 30px; color: rgb(51, 59, 43); margin-bottom: 10px; }
+.guide-intro { font-size: 13px; color: rgb(120, 109, 77); margin-bottom: 2px; white-space: normal; }
+.guide-heading { font-size: 16px; color: rgb(64, 73, 50); margin-top: 20px; margin-bottom: 8px; -unity-font-style: bold; }
+.guide-copy { font-size: 15px; color: rgb(75, 72, 54); white-space: normal; margin-right: 8px; }
+.guide-page-number { font-size: 10px; color: rgb(131, 121, 91); margin-top: 18px; padding-top: 10px; border-top-width: 1px; border-top-color: rgba(102, 94, 67, .22); -unity-text-align: middle-center; }
+.guide-close { width: 210px; height: 38px; align-self: center; margin-top: 10px; margin-bottom: 2px; border-width: 1px; border-color: rgb(137, 145, 110); border-radius: 2px; background-image: none; background-color: rgba(0, 0, 0, 0); color: rgb(234, 225, 192); font-size: 13px; }
+.guide-close:hover, .guide-close:focus { background-color: rgb(68, 82, 58); }
+.compact .guide-page { padding-left: 20px; padding-right: 20px; }
+.short .guide-page { padding-top: 20px; }
+.short .guide-title { font-size: 26px; }
